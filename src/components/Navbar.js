@@ -1,6 +1,5 @@
 import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { personal } from '../data/portfolio';
 
 const NAV = [
   { label: 'Home',     path: '/'         },
@@ -156,5 +155,4 @@ export default function Navbar() {
       </div>
     </nav>
   );
-}
 }

@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { skillGroups, personal } from '../data/portfolio';
+import { skillGroups } from '../data/portfolio';
 
 export default function Skills() {
   return (

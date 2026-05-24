@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
 import { personal } from '../data/portfolio';
 
 export default function Contact() {
